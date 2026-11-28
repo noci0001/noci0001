@@ -144,6 +144,35 @@ My time at 42 helped me develop a strong foundation in low-level programming, me
 
 ---
 
+
+## Scholarships, Leadership & Community
+
+- **42 Wolfsburg High-Performance Scholarship** — Full scholarship to study software engineering.
+- **Google Ambassador** — Liaison between 42 Wolfsburg and Google Munich.
+- **Scrimba Scholarship** — Awarded a scholarship for frontend development studies.
+- **HZ University of Applied Sciences Honours Program** — Field documentary exploring the experimental city of Auroville, India.
+- **European Solidarity Corps** — Six months of volunteering in Romania, teaching media literacy in high schools.
+- **Student Event Manager at 42 Wolfsburg** — Organised educational and recreational events for students and industry partners.
+- **Institute Representative** — Student representation, conferences and mediation.
+
+## Research & Innovation
+
+**Customer Center Innovation: Value Proposition for an Innovative Product Idea**
+
+TRANSMASK — A product innovation concept exploring transparent sanitary masks made from biomass and bio-based economy by-products.
+
+## Additional Freelance Projects
+
+### Johnsons — Restaurant Website
+
+Designed and developed a restaurant website in the Netherlands from scratch using React, including a booking system.
+
+### Efferus Forlag — Digital Publishing Platform
+
+Developed and improved an online editorial platform, including a custom PDF reader, modular article pages, database functionality and Mailchimp newsletter integration.
+
+---
+
 ## Engineering Mindset
 
 I am particularly interested in:
