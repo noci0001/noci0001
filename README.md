@@ -1,6 +1,8 @@
 
 # Hi, I'm Samuel 👋
 
+<img src="assets/samuel-nocita-headshot.jpg" alt="Studio portrait of Samuel Nocita" width="160">
+
 ### Software & R&D Engineer | Italy 🇮🇹
 
 I'm an engineer with an international background in software development, industrial automation and applied research.
