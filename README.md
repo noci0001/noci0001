@@ -1,68 +1,176 @@
-### Hi there 👋, my name is *Sam*
-I am Sam from Berlin, I code for a living and I live to code. I really enjoy low level languages like C and I mostly code in Rust. 
-You can checkout my LinkedIn profile at [my LinkedIn](https://linkedin.com/in/samuelnocita)
-### About Me
-- 🔭 I’m currently working on creating a **compression algoritm known as Douglas-reumer-reucker algorithm** for Bosch
-- 🤔 I’m looking for help with finding an **fulltime RUST role in tech** that challenges me and makes me create an impact 
-- 💬 Ask me about how RUST works! It's a relatively new language but it has already gained the status of one of the most respected in the tech world 
-- 📫 How to reach me: [my LinkedIn](https://linkedin.com/in/samuelnocita) or [samuelnocita@gmail.com](mailto:samuelnocita@gmail.com)
-- ⚡ Fun fact: Computer languages are not the only languages I find fascinating, human languages were my first passion and I speak a few like Italian, Spanish, French and soon I hope to master German
 
-### 💻 Tech Stack:
-![C](https://img.shields.io/badge/c-%2300599C.svg?style=for-the-badge&logo=c&logoColor=white) ![C++](https://img.shields.io/badge/c++-%2300599C.svg?style=for-the-badge&logo=c%2B%2B&logoColor=white) ![CSS3](https://img.shields.io/badge/css3-%231572B6.svg?style=for-the-badge&logo=css3&logoColor=white) ![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white) ![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E) ![Shell Script](https://img.shields.io/badge/shell_script-%23121011.svg?style=for-the-badge&logo=gnu-bash&logoColor=white) ![TypeScript](https://img.shields.io/badge/typescript-%23007ACC.svg?style=for-the-badge&logo=typescript&logoColor=white) ![NPM](https://img.shields.io/badge/NPM-%23000000.svg?style=for-the-badge&logo=npm&logoColor=white) ![NodeJS](https://img.shields.io/badge/node.js-6DA55F?style=for-the-badge&logo=node.js&logoColor=white) ![React](https://img.shields.io/badge/react-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB) ![Gimp Gnu Image Manipulation Program](https://img.shields.io/badge/Gimp-657D8B?style=for-the-badge&logo=gimp&logoColor=FFFFFF) ![Docker](https://img.shields.io/badge/docker-%230db7ed.svg?style=for-the-badge&logo=docker&logoColor=white) ![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=for-the-badge&logo=openjdk&logoColor=white)
+# Hi, I'm Samuel 👋
 
-## EDUCATION
+### Software & R&D Engineer | Italy 🇮🇹
 
-<h2 align="left">42 WOLFSBURG: Common core projects</h2>
+I'm an engineer with an international background in software development, industrial automation and applied research.
 
-___
+I enjoy understanding how things work from first principles, solving complex technical problems and building practical solutions at the intersection of software, hardware and engineering.
 
+My professional journey has taken me across Italy, Germany, Norway and the Netherlands.
 
-| Project| Circle  | Description     | Score    | Language |
-|--------|:-------:|-----------------|:--------:|:--------:|
-|[🤩WEBSERVER🤩](https://github.com/noci0001/42_Webserv)|-(4)-|C++ Programming|100/100|C++|
-|[🤖CPP_MODULES🤖](https://github.com/noci0001/Object-Oriented-Practice)|-(4)-|C++ Programming|100/100|C++|
-|[🐚 MINISHELL🐚](https://github.com/noci0001/42_Minishell)|-(3)-|Creation of Bash shell functionalities|100/100|C|
-|[🤔 PHILOSOPHERS🤔](https://github.com/noci0001/42_philosophers)|-(3)-|Multithreading program about resource management|100/100|C|
-|[🎮 CUB3D🎮]((https://github.com/thedatab0y/cub3D))|-(3)-|3D game with raycasting|100/100|C|
-|[🦄 PIPEX🦄](https://github.com/noci0001/42_Pipex)|-(2)-|UNIX redirections and pipes| 115/100| C|
-|[🧮 PUSHSWAP🧮](https://github.com/noci0001/)|-(2)-|Sorting algorythm|100/100|C|
-|[🖼️ FRACTOL🖼️](https://github.com/noci0001/42_FRACTOL)|-(2)-|2D creation of fractols, using minilibx|101/100|C|
-|[🤓 BORN2BEROOT🤓](https://github.com/noci0001)|-(1)-|Virtual machine|110/100||
-|[♻️ GETNEXTLINE♻️](https://github.com/noci0001)|-(1)-|Reading from a file descriptor|125/100|C|
-|[🖨️ FTPRINTF🖨️](https://github.com/noci0001)|-(1)-|Recreation of printf function|100/100|C|
-|[📖 LIBFT📖](https://github.com/noci0001/42_Libft)|-(0)-|First Library|100/100|C|
+[LinkedIn](https://linkedin.com/in/samuelnocita) · [Portfolio](https://my-portfolio-website-one.vercel.app/) · [Email](mailto:samuelnocita@gmail.com)
 
-___
+---
 
-## SKILLS
+## Professional Experience
 
-🌕 Bash, Linux, Docker
-🌔 C, C++, RUST
-🌓 React
-🌒 HTML, CSS, JavaScript
-🌑 Procreate, Figma, Canva
+### GreenWaves Technologies — R&D Engineer
+*Italy | Present*
 
-## EXPERIENCE
+- Software development and industrial automation.
+- PLC programming and HMI development.
+- Hardware-software integration, sensors and data acquisition.
+- Microwave engineering and numerical simulations.
+- Research, prototyping, product development and technical validation.
 
-**BOSCH - Rust Software Engineer - Berlin, Germany**
-KUKSA.val, Fleet Management, Douglas-Reumer-Pucker Algo...
+### Bosch — Software Engineer Intern
+*Berlin, Germany | 2024*
 
-**42Wolfsburg - Minishell - Berlin, Germany**
-Cooperated in team of developers with the goal of programming a shell program executing commands in C.
+- Developed an asynchronous telemetry compression program in Rust for electric vehicle fleet management.
+- Implemented the Ramer–Douglas–Peucker algorithm for data reduction.
+- Worked with Tokio, multithreading, asynchronous communication and InfluxDB.
+- Contributed to software development within the KUKSA.val ecosystem.
 
-**EFFERUS FORLAG - FULL STACK DEVELOPER - OSLO, NORWAY**
-Led the development and overhauling of entire permaculture website with half a million visits per year leveraging HTML, CSS, JavaScript, Netlify, Git, etc. and database handling.
+### Apple — IT Specialist
+*Italy | 2024–2025*
 
-**Hobby Jobby - Front End Design and Developer - EINDHOVEN, NETHERLANDS**
-Designed and led the implementation of online marketplace of small jobs using HTML, CSS, JavaScript and WordPress alongside Hive extension.
+### 42 Wolfsburg — Full Stack Developer
+*Germany | 2023*
 
-**Lab5 - Software Engineer Intern (Business Development focus) - VENICE, Italy**
-Improved UX design of Customer Journey, tested quality of code and intense debug and reformatting of code base.
+- Developed an interactive climate-focused minigame for a Volkswagen Smart City installation.
+- Combined software development, user interaction and creative problem-solving.
 
-# 📊 GitHub Stats:
-![](https://github-readme-stats.vercel.app/api?username=noci0001&theme=dark&hide_border=false&include_all_commits=false&count_private=false)<br/>
-![](https://github-readme-streak-stats.herokuapp.com/?user=noci0001&theme=dark&hide_border=false)<br/>
-![](https://github-readme-stats.vercel.app/api/top-langs/?username=noci0001&theme=dark&hide_border=false&include_all_commits=false&count_private=false&layout=compact)
+### Efferus Forlag — Web Developer
+*Oslo, Norway | 2022–2023*
 
-[![Anurag's GitHub stats](https://github-readme-stats.vercel.app/api?username=noci0001)](https://github.com/anuraghazra/github-readme-stats)
+- Maintained and improved an editorial platform with approximately 7,000 articles and 500,000 annual visits.
+- Worked on software development, debugging, testing and database management.
+
+### Hobby Jobby — Full Stack Developer
+*Eindhoven, Netherlands | 2021–2022*
+
+- Designed and implemented an online marketplace for small jobs.
+- Worked across frontend development, UX/UI design, JavaScript and WordPress.
+
+### Lab5 — Software Engineer Intern
+*Venice, Italy*
+
+- Contributed to customer journey improvements, software testing, debugging and codebase maintenance.
+
+---
+
+## Technical Toolkit
+
+### Programming Languages
+
+![Rust](https://img.shields.io/badge/Rust-000000?style=flat-square&logo=rust&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
+![C](https://img.shields.io/badge/C-A8B9CC?style=flat-square&logo=c&logoColor=black)
+![C++](https://img.shields.io/badge/C++-00599C?style=flat-square&logo=cplusplus&logoColor=white)
+![Bash](https://img.shields.io/badge/Bash-4EAA25?style=flat-square&logo=gnubash&logoColor=white)
+
+### Software Engineering
+
+- Backend and full-stack development
+- Asynchronous programming and concurrency
+- Algorithms and data structures
+- React, Next.js and Node.js
+- SQL and InfluxDB
+- Software testing and debugging
+
+### Infrastructure & Development Tools
+
+![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
+![AWS](https://img.shields.io/badge/AWS-232F3E?style=flat-square&logo=amazonwebservices&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)
+
+### Industrial & Applied Engineering
+
+- PLC and HMI development
+- Industrial automation
+- Hardware-software integration
+- Sensors and data acquisition
+- RF and microwave engineering
+- Numerical simulation
+- Product research and development
+
+---
+
+## Selected Projects
+
+### Asynchronous Telemetry Compression — Bosch
+
+A Rust-based telemetry processing program developed for electric vehicle fleet management.
+
+The project combined computational geometry, asynchronous programming and time-series data management to reduce telemetry storage requirements.
+
+**Technologies:** Rust, Tokio, InfluxDB, multithreading, Ramer–Douglas–Peucker algorithm.
+
+### Industrial Automation & Applied R&D
+
+Development and integration of software and hardware for industrial equipment, combining control systems, user interfaces, sensors, data acquisition and experimental validation.
+
+**Technologies:** PLC, HMI, Python, industrial communication and numerical simulation.
+
+### Volkswagen Smart City — Interactive Climate Experience
+
+An interactive minigame developed for a Smart City installation, combining full-stack development with an educational user experience.
+
+---
+
+## Computer Science Foundations — 42 Wolfsburg
+
+My time at 42 helped me develop a strong foundation in low-level programming, memory management, operating systems, networking, algorithms and concurrent programming through project-based learning.
+
+| Project | Description | Language | Score |
+|---|---|---|---|
+| [Webserv](https://github.com/noci0001/42_Webserv) | HTTP web server | C++ | 100/100 |
+| [CPP Modules](https://github.com/noci0001/Object-Oriented-Practice) | Object-oriented programming | C++ | 100/100 |
+| [Minishell](https://github.com/noci0001/42_Minishell) | Unix shell implementation | C | 100/100 |
+| [Philosophers](https://github.com/noci0001/42_philosophers) | Multithreading and resource management | C | 100/100 |
+| Cub3D | 3D graphics and raycasting | C | 100/100 |
+| [Pipex](https://github.com/noci0001/42_Pipex) | Unix pipes and redirections | C | 115/100 |
+| Push Swap | Sorting algorithms | C | 100/100 |
+| [Fractol](https://github.com/noci0001/42_FRACTOL) | Mathematical visualization and fractals | C | 101/100 |
+| Born2beroot | Linux system administration and virtualization | Linux | 110/100 |
+| Get Next Line | File descriptors and buffered reading | C | 125/100 |
+| FT Printf | Formatted output implementation | C | 100/100 |
+| [Libft](https://github.com/noci0001/42_Libft) | Custom C standard library | C | 100/100 |
+
+---
+
+## Engineering Mindset
+
+I am particularly interested in:
+
+- Systems programming and software architecture.
+- Performance optimization and efficient algorithms.
+- Artificial intelligence and AI-assisted engineering.
+- Physics, electronics and applied science.
+- Industrial automation and intelligent systems.
+- Understanding complex systems from first principles.
+
+I use AI tools to accelerate development, explore unfamiliar technical domains and challenge my assumptions while maintaining independent technical judgment.
+
+Beyond engineering, I have a longstanding interest in human languages, international cultures and continuous learning.
+
+---
+
+## GitHub Activity
+
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=noci0001&show_icons=true&theme=transparent&hide_border=true)
+
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=noci0001&layout=compact&theme=transparent&hide_border=true)
+
+---
+
+## Let's Connect
+
+- [LinkedIn](https://linkedin.com/in/samuelnocita)
+- [Personal Portfolio](https://my-portfolio-website-one.vercel.app/)
+- [Email](mailto:samuelnocita@gmail.com)
